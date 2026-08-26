@@ -1,0 +1,32 @@
+/*********************************************************
+* Description: Main style sheet
+* Author: Carlos Chacin
+* Date: 08/26/2026
+*********************************************************/
+body {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+}
+
+main {
+  display: block;
+  padding: 10px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+main img {
+  border-radius: 12%;
+  max-width: 90%;
+}
+
+main div:has(p) {
+  margin: auto;
+  max-width: 500px;
+}
+
+main div>p {
+  text-align: left;
+}
