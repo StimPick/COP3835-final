@@ -3,3 +3,74 @@
 * Author: Carlos Chacin
 * Date: 08/26/2026
 *********************************************************/
+
+html {
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h1::first-letter {
+  font-size: 1.90em;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.17em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+h5 {
+  font-size: .83em;
+}
+
+h6 {
+  font-size: .67em;
+}
+
+header img {
+  display: block;
+  float: left;
+}
+
+header h2 {
+  color: orange;
+  font-style: italic;
+  font-size: 38px;
+}
+
+header h2,
+header h3 {
+  margin-left: 100px;
+}
+
+a {
+  font-weight: bold;
+}
+
+a,
+a:visited {
+  color: orange;
+}
+
+a:hover,
+a:focus {
+  color: green;
+}
+
+ul li:not(:first-child) {
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+}
