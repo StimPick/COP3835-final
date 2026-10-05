@@ -1,20 +1,22 @@
 /*********************************************************
 * Description: Main style sheet
 * Author: Carlos Chacin
-* Date: 09/22/2026
+* Date: 10/04/2026
 *********************************************************/
 
 html {
   font-family: sans-serif;
   background-image: url("../media/images/bats.gif");
   background-repeat: repeat;
+  font-size: calc(0.5em + 60%)
 }
 
 body {
+  max-width: 1000px;
   background-color: white;
-  max-width: 80%;
   margin: auto;
   box-shadow: 1px 1px 13px 1px black;
+  font-size: calc(90% + 0.3vw);
 }
 
 hr {
@@ -28,6 +30,7 @@ h1 {
 
 h1::first-letter {
   font-size: 1.90em;
+  /* font-size: 2.4em; */
 }
 
 h2 {
@@ -52,12 +55,15 @@ h6 {
 
 header {
   border-bottom: 1px solid black;
-  padding: 20px;
-  padding-bottom: 30px;
+  padding: 2em;
+  padding-bottom: 1.6em;
   background: linear-gradient(45deg, white, orange 75%, black 100%);
 }
 
 header img {
+  max-width: 85px;
+  width: 100%;
+  min-width: 40px;
   display: block;
   float: left;
 }
@@ -68,16 +74,13 @@ header h3 {
 }
 
 header h2 {
-  font-size: 38px;
-}
-
-header h2 {
+  font-size: 2.4em;
   margin-bottom: 0;
-  padding: 0px 0px 0px 100px;
+  padding: 0 0 0 2.6em;
 }
 
 header h3 {
-  padding-left: 100px;
+  padding-left: 5.3em;
   margin-top: 0;
 }
 
@@ -96,24 +99,73 @@ a:focus {
 }
 
 ul li:not(:first-child) {
-  margin-top: 8px;
+  margin-top: 0.5em;
 }
 
 footer {
   text-align: center;
-  font-size: 12px;
-  padding: 14px 0;
+  font-size: calc(.8em + .001vw);
+  padding: 0.9em 0;
 }
 
 main {
-  padding: 0 10px;
+  display: flex;
+  flex-direction: row-reverse;
+  margin: auto;
+  padding: 0 0.9em;
+}
+
+main section:first-child {
+  margin-left: 1em;
+  flex-basis: 65%;
+}
+
+main section:last-child {
+  flex-basis: 35%;
+}
+
+.cat-image {
+  width: 100%;
+  max-width: 150px;
+}
+
+.guarantee h3 {
+  margin-top: 0.6em;
 }
 
 .guarantee {
   background-color: orange;
   border-radius: 10px;
-  margin-left: 15px;
-  margin-right: 15px;
-  margin-bottom: 10px;
-  padding: 5px 10px;
+  margin-left: 1em;
+  margin-right: 1em;
+  margin-bottom: 0.7em;
+  padding: 0.4em 0.6em;
+}
+
+@media (max-width: 585px) {
+  html {
+    line-height: 1.3;
+  }
+
+  header h2 {
+    font-size: 1.87em;
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  header {
+    text-align: center;
+  }
+
+  header h2,
+  header h3 {
+    padding: 0
+  }
+
+  header img {
+    margin: auto;
+    float: none;
+  }
 }
