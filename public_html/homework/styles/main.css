@@ -1,7 +1,7 @@
 /*********************************************************
 * Description: Main style sheet
 * Author: Carlos Chacin
-* Date: 10/04/2026
+* Date: 10/08/2026
 *********************************************************/
 
 html {
@@ -92,21 +92,21 @@ header h3 {
   margin-top: 0;
 }
 
-a {
+main a {
   font-weight: bold;
 }
 
-a,
-a:visited {
+main a,
+main a:visited {
   color: orange;
 }
 
-a:hover,
-a:focus {
+main a:hover,
+main a:focus {
   color: green;
 }
 
-ul li:not(:first-child) {
+main ul li:not(:first-child) {
   margin-top: 0.5em;
 }
 
