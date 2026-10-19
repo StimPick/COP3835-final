@@ -3,6 +3,40 @@
 * Author: Carlos Chacin
 * Date: 10/18/2026
 *********************************************************/
+#checkbox-toggle {
+  display: none;
+}
+
+
+#checkbox-toggle:checked~.menu-button::after {
+  content: "\2716";
+}
+
+
+#checkbox-toggle:checked~.menu {
+  display: block;
+}
+
+.menu-button {
+  font-size: 35px;
+  color: white;
+  padding: 0.25em 1em;
+}
+
+.menu-button::after {
+  content: "\2630";
+}
+
+nav {
+  line-height: normal;
+  position: relative;
+  background-color: black;
+}
+
+.menu {
+  background-color: black;
+}
+
 nav .down-arrow {
   display: none;
 }
@@ -11,10 +45,6 @@ nav .right-arrow {
   display: inline;
 }
 
-nav {
-  display: block;
-  background-color: black;
-}
 
 nav li {
   display: block;
@@ -43,26 +73,31 @@ nav a:hover {
   background-color: grey;
 }
 
-nav>ul {
+.menu {
   margin: 0;
   padding: 0;
-  display: flex;
+  display: none;
+  position: absolute;
+  left: 0;
+
   flex-direction: column;
   justify-content: space-evenly;
   list-style-type: none;
 }
 
-nav>ul>li {
+.menu>li {
   min-width: 12%;
   position: relative;
   margin: 0;
   padding: 0;
 }
 
-nav>ul>li>ul {
+.menu>li>ul {
   display: none;
   text-align: left;
   position: absolute;
+  left: 100%;
+  top: 0;
   margin: 0;
   padding: 0;
   flex-direction: column;
@@ -73,16 +108,19 @@ nav>ul>li>ul {
   width: max-content
 }
 
-nav>ul>li>ul>li {
+.menu>li>ul>li {
   padding: 0em .6em;
 }
 
-nav>ul>li:hover ul {
+.menu>li:hover ul {
   display: flex;
 }
 
 @media (min-width: 800px) {
-  /* # TODO: Display the menu horizontally if the menu checkbox is checked. */
+
+  #checkbox-toggle {
+    display: none;
+  }
 
   nav .down-arrow {
     display: inline;
@@ -92,11 +130,11 @@ nav>ul>li:hover ul {
     display: none;
   }
 
-  nav>ul>li {
+  .menu>li {
     text-align: center;
   }
 
-  nav>ul>li>ul {
+  .menu>li>ul {
     top: 100%;
     transform: translateX(-50%);
     left: 50%;
@@ -107,7 +145,14 @@ nav>ul>li:hover ul {
     display: block
   }
 
-  nav ul {
+  .menu {
+    display: flex;
+    position: relative;
     flex-direction: row;
+  }
+
+  .checkbox-toggle,
+  .menu-button {
+    display: none;
   }
 }
