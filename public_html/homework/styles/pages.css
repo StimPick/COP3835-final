@@ -1,0 +1,38 @@
+/*********************************************************
+* Description: Pages CSS Sheet
+* Author: Carlos Chacin
+* Date: 10/23/2026
+*********************************************************/
+
+.product-listing ul {
+  padding: 0;
+}
+
+ul.product-listing {
+  padding: 0
+}
+
+ul.product-listing>li:not(:first-child) {
+  padding-top: 30px;
+}
+
+.product-listing li {
+  list-style: none;
+}
+
+.product-listing a {
+  text-decoration: none;
+}
+
+.product-listing p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+ul.product-listing>li>ul>li:first-child {
+  font-size: 1.2em;
+}
+
+ul.product-listing>li>ul>li {
+  margin-top: 8px;
+}

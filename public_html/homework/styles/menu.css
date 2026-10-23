@@ -1,11 +1,11 @@
 /*********************************************************
 * Description: Navigation style sheet
 * Author: Carlos Chacin
-* Date: 10/18/2026
+* Date: 10/23/2026
 *********************************************************/
 nav {
   font-family: sans-serif;
-  font-size: clamp(1em, calc(100% + .5vw), 1.2em);
+  font-size: clamp(0.9em, calc(90% + 0.3vw), 1.1em);
   line-height: clamp(1.5em, calc(1em + .1vh), 2em);
 }
 
@@ -67,7 +67,7 @@ nav a:visited {
   color: white;
 }
 
-nav .active a {
+nav a.active {
   color: orange;
   font-weight: bold;
 }
