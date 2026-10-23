@@ -3,6 +3,12 @@
 * Author: Carlos Chacin
 * Date: 10/18/2026
 *********************************************************/
+nav {
+  font-family: sans-serif;
+  font-size: clamp(1em, calc(100% + .5vw), 1.2em);
+  line-height: clamp(1.5em, calc(1em + .1vh), 2em);
+}
+
 #checkbox-toggle {
   display: none;
 }
