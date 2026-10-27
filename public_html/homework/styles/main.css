@@ -1,8 +1,14 @@
 /*********************************************************
 * Description: Main style sheet
 * Author: Carlos Chacin
-* Date: 10/18/2026
+* Date: 10/30/2026
 *********************************************************/
+
+.creepster-regular {
+  font-family: "Creepster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
 
 html {
   font-family: sans-serif;
@@ -64,6 +70,10 @@ header {
   background: linear-gradient(45deg, white, orange 75%);
 }
 
+header div {
+  display: grid;
+}
+
 header img {
   max-width: 45px;
   width: 100%;
@@ -80,7 +90,8 @@ header h3 {
 }
 
 header h2 {
-  font-size: clamp(1.10em, calc(100% + 4.5vw), 2.3em);
+  font-size: clamp(1.10em, calc(100% + 4.5vw), 3.3em);
+  font-family: "Creepster";
   line-height: 1em;
   margin-bottom: 0;
 }
@@ -102,10 +113,6 @@ main a:visited {
 main a:hover,
 main a:focus {
   color: green;
-}
-
-main ul li:not(:first-child) {
-  margin-top: 0.5em;
 }
 
 footer {
@@ -173,7 +180,7 @@ main section:last-child {
   }
 
   header h2 {
-    font-size: clamp(1.10em, calc(100% + 1.5vw), 3.0em);
+    font-size: clamp(1.10em, calc(100% + 3.5vw), 3.0em);
     line-height: 1em;
     margin-bottom: 0;
   }

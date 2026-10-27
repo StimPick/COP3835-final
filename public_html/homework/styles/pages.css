@@ -1,8 +1,45 @@
 /*********************************************************
 * Description: Pages CSS Sheet
 * Author: Carlos Chacin
-* Date: 10/23/2026
+* Date: 10/30/2026
 *********************************************************/
+
+.product-listing ul:has(figure) {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.product-listing ul li>figure {
+  margin: 0 0.4em 0 0;
+}
+
+.product-listing>li>ul>li:first-child {
+  flex: 0 0 12rem;
+  /* don't grow, don't shrink, always 11rem */
+}
+
+.product-listing ul li>figure>figcaption a {
+  margin: 0;
+  width: fit-content;
+  color: orange;
+  color: color-mix(in srgb, orange, black 10%);
+}
+
+.product-listing ul li>figure>figcaption a:hover {
+  color: green;
+}
+
+.product-listing ul li>figure img {
+  width: 100%;
+  max-width: 154px;
+}
+
+.product-listing ul li:has(figure)~li {
+  max-width: 18em;
+}
+
+/*^^^^^^^^^^^^^ NEW STUFF ADDED ABOVE! ^^^^^^^^^^^^^*/
 
 .product-listing ul {
   padding: 0;
@@ -35,4 +72,10 @@ ul.product-listing>li>ul>li:first-child {
 
 ul.product-listing>li>ul>li {
   margin-top: 8px;
+}
+
+@media (max-width: 400px) {
+  .product-listing ul:has(figure) {
+    flex-direction: column;
+  }
 }
