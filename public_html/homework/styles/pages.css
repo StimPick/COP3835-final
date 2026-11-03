@@ -1,8 +1,76 @@
 /*********************************************************
 * Description: Pages CSS Sheet
 * Author: Carlos Chacin
-* Date: 10/30/2026
+* Date: 11/05/2026
 *********************************************************/
+
+main:has(.also-bought) section:first-child {
+  margin-left: 0;
+}
+
+main:has(.also-bought) {
+  margin-top: 1em;
+  align-items: flex-start;
+}
+
+main:has(.also-bought) .guarantee {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.also-bought {
+  width: 100%;
+  display: grid;
+  grid-template-rows: [catheader] auto [catproduct] auto [catext] auto [alsobought] auto;
+  grid-template-columns: none;
+  grid-template-areas:
+    "catheader"
+    "catproduct"
+    "catext"
+    "alsobought";
+}
+
+.cat-header {
+  grid-area: catheader;
+}
+
+.cat-product {
+  grid-area: catproduct;
+}
+
+.cat-text {
+  grid-area: catext;
+}
+
+.also-bought div:has(ul) {
+  grid-area: alsobought;
+  background-color: #f5deb3;
+  border-radius: 10px;
+  margin-bottom: 0.7em;
+  padding: 0.4em 0.6em;
+}
+
+.also-bought ul {
+  grid-area: alsobought;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  list-style: none;
+  padding: 0;
+}
+
+.also-bought li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: .8em;
+}
+
+.also-bought ul li img {
+  width: 100%;
+  max-width: 90px;
+}
 
 .product-listing ul:has(figure) {
   display: flex;
@@ -38,8 +106,6 @@
 .product-listing ul li:has(figure)~li {
   max-width: 18em;
 }
-
-/*^^^^^^^^^^^^^ NEW STUFF ADDED ABOVE! ^^^^^^^^^^^^^*/
 
 .product-listing ul {
   padding: 0;
@@ -77,5 +143,39 @@ ul.product-listing>li>ul>li {
 @media (max-width: 400px) {
   .product-listing ul:has(figure) {
     flex-direction: column;
+  }
+}
+
+@media (min-width: 800px) {
+  .also-bought {
+    grid-template-areas:
+      "catheader  catheader alsobought"
+      "catproduct catext    alsobought";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: .6rem;
+  }
+
+  .also-bought ul {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .also-bought p,
+  .also-bought h2 {
+    margin-top: 0;
+  }
+
+  main:has(.also-bought) section:first-child {
+    flex-basis: 75%;
+  }
+
+  main:has(.also-bought) section:last-child {
+    flex-basis: 25%;
+  }
+
+
+  main:has(.also-bought) .guarantee {
+    margin-right: 2em;
   }
 }
