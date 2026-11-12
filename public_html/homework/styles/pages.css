@@ -227,7 +227,7 @@ ul.product-listing>li>ul>li {
     background-color: #F5DEB3;
   }
 
-  section.product-list table tbody tr td:nth-child(1) a:visited {
+  section.product-list table tbody tr td:nth-child(1) a {
     color: green;
   }
 
