@@ -1,12 +1,169 @@
+<!---------------------------------------------------------
+- Description: Product List Page
+- Author: Carlos Chacin
+- Date: 11/12/2026
+---------------------------------------------------------->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products</title>
-    <link rel="icon" href="../images/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel=icon href="../media/images/favicon.ico" type=image/x-icon>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/pages.css">
+  <link rel="stylesheet" href="../styles/menu.css">
+  <title>Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Under Construction</h1>
+  <header>
+    <img src="../media/images/pumpkin.gif" />
+    <div>
+      <h2>The Halloween Store</h2>
+      <h3>For the little Goblin in all of us!</h3>
+    </div>
+  </header>
+
+  <nav>
+    <input type="checkbox" id="checkbox-toggle">
+    <label for="checkbox-toggle" class="menu-button" aria-label="Menu"></label>
+
+    <ul class="menu">
+      <li><a href="../index.html">Home</a></li>
+      <li>
+        <a class="active" href="../products/index.html">Products <span class="down-arrow">&#9660;</span><span
+            class="right-arrow">&#9654;</span></a>
+        <ul>
+          <li><a href="../products/props/index.html">Props</a></li>
+          <li><a href="../products/costumes/index.html">Costumes</a></li>
+          <li><a href="../products/special/index.html">Special FX</a></li>
+          <li><a href="../products/masks/index.html">Masks</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="../personal/index.html">Personal <span class="down-arrow">&#9660;</span><span
+            class="right-arrow">&#9654;</span></a>
+        <ul>
+          <li><a href="../personal/pictures/index.html">Pictures</a></li>
+          <li><a href="../personal/videos/index.html">Videos</a></li>
+          <li><a href="../personal/haunted/index.html">Haunted House</a></li>
+          <li><a href="../personal/stories/index.html">Scary Stories</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="../decorations/index.html">Decorating Ideas <span class="down-arrow">&#9660;</span><span
+            class="right-arrow">&#9654;</span></a>
+        <ul>
+          <li><a href="../decorations/indoor/index.html">Indoor</a></li>
+          <li><a href="../decorations/outdoor/index.html">Outdoor</a></li>
+          <li><a href="../decorations/table/index.html">Tables</a></li>
+          <li><a href="../decorations/treats/index.html">Treats</a></li>
+        </ul>
+      </li>
+      <li><a href="../email/index.html">Join Email</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="product-list">
+      <h1>Product List</h1>
+
+      <table>
+        <tr>
+          <th>Category</th>
+          <th>Description</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td><a href="./costumes">Costumes</a></td>
+          <td><a href="./costumes/powers.html">Austin Powers</a></td>
+          <td>$79.50</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./costumes/frank.html">Frankstein</a></td>
+          <td>$49.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./costumes/martian.html">Martian</a></td>
+          <td>$69.99</td>
+        </tr>
+        <tr>
+          <td><a href="./masks/">Masks</a></td>
+          <td><a href="./masks/freddy.html">Freddy</a></td>
+          <td>$44.50</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./masks/vader.html">Darth Vader</a></td>
+          <td>$124.50</td>
+        </tr>
+        <tr>
+          <td><a href="./props">Props</a></td>
+          <td><a href="./props/cat.html">20" Deranged cat</a></td>
+          <td>$39.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./props/bats.html">Flying bats</a></td>
+          <td>$14.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./props/rat-16.html">16" Ugly rat</a></td>
+          <td>$14.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./props/rat-16.html">20" Uglier rat</a></td>
+          <td>$19.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./props/skeleton.html">Plastic skeleton</a></td>
+          <td>$12.50</td>
+        </tr>
+        <tr>
+          <td><a href="./special">Special Effects</a></td>
+          <td><a href="./special/fog-machine.html">Fog machine</a></td>
+          <td>$34.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./special/fog-juice.html">Fog juice</a></td>
+          <td>$9.99</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><a href="./special/mini-strobe.html">Mini strobe light</a></td>
+          <td>$14.99</td>
+        </tr>
+      </table>
+
+      <br />
+      <br />
+    </section>
+
+    <section>
+      <br />
+      <div class="guarantee">
+        <h3>My guarantee</h3>
+        <p>
+          If you aren't completely satisfied with everything you buy from my site, you can return it for a full refund.
+          <b>No questions asked!</b>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <hr />
+  <footer>&copy; 2026 Ben Murach</footer>
+
 </body>
+
 </html>

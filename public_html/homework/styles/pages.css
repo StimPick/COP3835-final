@@ -1,8 +1,29 @@
 /*********************************************************
 * Description: Pages CSS Sheet
 * Author: Carlos Chacin
-* Date: 11/05/2026
+* Date: 11/12/2026
 *********************************************************/
+
+section.product-list table {
+  width: 96%;
+}
+
+
+section.product-list table tbody tr {
+  text-align: left;
+}
+
+section.product-list table tbody tr td:not(:first-child),
+section.product-list table tbody tr th:not(:first-child) {
+  text-align: left;
+  padding-left: 20px;
+}
+
+section.product-list table tbody tr td:nth-child(3) {
+  text-align: center;
+  background-color: #F5DEB3;
+  padding-right: 20px;
+}
 
 main:has(.also-bought) section:first-child {
   margin-left: 0;
@@ -177,5 +198,44 @@ ul.product-listing>li>ul>li {
 
   main:has(.also-bought) .guarantee {
     margin-right: 2em;
+  }
+}
+
+@media (max-width: 640px) {
+  section.product-list table tbody th {
+    display: none;
+  }
+
+  section.product-list table tbody tr:has(td) {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  section.product-list table tbody tr td:first-child:not(:has(a)) {
+    display: none;
+  }
+
+  section.product-list table tbody tr td:not(:first-child),
+  section.product-list table tbody tr th:not(:first-child) {
+    text-align: left;
+    padding-left: 0px;
+  }
+
+  section.product-list table tbody tr td:nth-child(1):has(a) {
+    background-color: #F5DEB3;
+  }
+
+  section.product-list table tbody tr td:nth-child(1) a:visited {
+    color: green;
+  }
+
+  section.product-list table tbody tr td:nth-child(3) {
+    background: none;
+  }
+
+  section.product-list table tbody tr td:first-child:has(a) {
+    flex-basis: 100%;
   }
 }
