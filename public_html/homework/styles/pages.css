@@ -1,8 +1,42 @@
 /*********************************************************
 * Description: Pages CSS Sheet
 * Author: Carlos Chacin
-* Date: 11/12/2026
+* Date: 11/17/2026
 *********************************************************/
+
+section.email input {
+  margin-bottom: 20px;
+  width: 98%;
+  height: 2em;
+  font-size: 0.9em;
+  padding: 5px;
+}
+
+section.email input:invalid {
+  border-color: red;
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
+
+section.email input:valid {
+  border-color: green;
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
+
+section.email input#submit {
+  font-size: 1.1em;
+  padding: 0 .1em 0 .1em;
+  max-width: 6.1em;
+  background-color: orange;
+  color: black;
+  border-color: black;
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
 
 section.product-list table {
   width: 96%;
