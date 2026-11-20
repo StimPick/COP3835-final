@@ -4,6 +4,10 @@
 * Date: 11/17/2026
 *********************************************************/
 
+section.video {
+  text-align: center;
+}
+
 section.email input {
   margin-bottom: 20px;
   width: 98%;
@@ -202,6 +206,11 @@ ul.product-listing>li>ul>li {
 }
 
 @media (min-width: 800px) {
+  section.video {
+    text-align: left;
+    margin-bottom: 1em;
+  }
+
   .also-bought {
     grid-template-areas:
       "catheader  catheader alsobought"
