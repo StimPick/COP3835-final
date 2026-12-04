@@ -75,9 +75,44 @@ section.equipment img {
   /* border-radius: 12px; */
 }
 
+section.post {
+  background-color: #00000000;
+  margin: auto;
+  max-width: 100%;
+}
+
+section.post img {
+  max-width: 100%;
+  margin: none;
+}
+
+table {
+  margin: auto;
+}
+
+table,
+th,
+td {
+  border: 1px solid var(--pink);
+  padding: 0.3em;
+}
+
 @media (min-width: 1000px) {}
 
 @media (min-width: 800px) {
+  section.post img {
+    max-width: 90%;
+    display: block;
+    margin: auto;
+  }
+
+  section.post {
+    background-color: #00000000;
+    margin: 0;
+    padding: 2em;
+  }
+
+
   section.email:first-child {
     /* flex-grow: 2; */
     margin-right: 2em;
