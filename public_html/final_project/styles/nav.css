@@ -1,0 +1,163 @@
+/*********************************************************
+* Description: Navigation style sheet
+* Author: Carlos Chacin
+* Date: 12/03/2026
+*********************************************************/
+nav {
+  width: 100%;
+  font-family: sans-serif;
+  font-size: clamp(0.9em, calc(90% + 0.3vw), 1.1em);
+  line-height: clamp(1.5em, calc(1em + .1vh), 2em);
+}
+
+#checkbox-toggle {
+  display: none;
+}
+
+#checkbox-toggle:checked~.menu-button::after {
+  content: "\2716";
+}
+
+#checkbox-toggle:checked~.menu {
+  display: block;
+}
+
+.menu-button {
+  font-size: 35px;
+  color: white;
+  padding: 0.25em 1em;
+}
+
+.menu-button::after {
+  content: "\2630";
+}
+
+nav {
+  line-height: normal;
+  position: relative;
+  background-color: #665fe8;
+}
+
+.menu {
+  background-color: #665fe8;
+}
+
+nav .down-arrow {
+  display: none;
+}
+
+nav .right-arrow {
+  display: inline;
+}
+
+
+nav li {
+  display: block;
+  color: white;
+}
+
+nav a {
+  display: block;
+  text-decoration: none;
+  padding: .7em .2em;
+  height: stretch;
+}
+
+nav a,
+nav a:visited {
+  color: white;
+}
+
+nav a.active {
+  background-color: #161122;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: white;
+  background-color: #4e47c6;
+}
+
+.menu {
+  margin: 0;
+  padding: 0;
+  display: none;
+  position: absolute;
+  left: 0;
+
+  flex-direction: column;
+  justify-content: space-evenly;
+  list-style-type: none;
+}
+
+.menu>li {
+  min-width: 12%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.menu>li>ul {
+  display: none;
+  text-align: left;
+  position: absolute;
+  left: 100%;
+  top: 0;
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  list-style-type: none;
+  background-color: #665fe8;
+  padding-bottom: 0.5em;
+  min-width: 110%;
+  width: max-content
+}
+
+.menu>li>ul>li {
+  padding: 0em .6em;
+}
+
+.menu>li:hover ul {
+  display: flex;
+}
+
+@media (min-width: 800px) {
+
+  #checkbox-toggle {
+    display: none;
+  }
+
+  nav .down-arrow {
+    display: inline;
+  }
+
+  nav .right-arrow {
+    display: none;
+  }
+
+  .menu>li {
+    text-align: center;
+  }
+
+  .menu>li>ul {
+    top: 100%;
+    transform: translateX(-50%);
+    left: 50%;
+  }
+
+  nav,
+  nav li {
+    display: block
+  }
+
+  .menu {
+    display: flex;
+    position: relative;
+    flex-direction: row;
+  }
+
+  .checkbox-toggle,
+  .menu-button {
+    display: none;
+  }
+}

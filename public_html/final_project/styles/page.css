@@ -1,0 +1,86 @@
+/*********************************************************
+* Description: style sheet for pages
+* Author: Carlos Chacin
+* Date: 12/03/2026
+*********************************************************/
+:root {
+  --pink: #ea73ca;
+  --purple: #665fe8;
+}
+
+section.email {
+  margin: 2em;
+}
+
+section.email:first-child {
+  flex-grow: 1;
+  margin-bottom: 2em;
+}
+
+section.email input {
+  margin-bottom: 20px;
+  width: 98%;
+  height: 2em;
+  font-size: 0.9em;
+  padding: 5px;
+}
+
+section.email input:invalid {
+  border-color: indianred;
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
+
+section.email input:valid {
+  border-color: var(--purple);
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
+
+section.email input#submit {
+  cursor: pointer;
+  font-size: 1.1em;
+  padding: 0 .1em 0 .1em;
+  max-width: 6.1em;
+  background-color: #161122;
+  color: white;
+  border-color: black;
+  border-width: 4px;
+  border-radius: 8px;
+  border-style: solid;
+}
+
+section.equipment {
+  max-width: 600px;
+  /* border-radius: 12px; */
+  /* padding: 1px 1em 0.3em 1em; */
+  /* padding-bottom: 1em; */
+}
+
+section.equipment:nth-child(even) {
+  background-color: #00000000;
+}
+
+section.equipment:nth-child(odd) {
+  margin-bottom: 1em;
+  background-color: #00000000;
+}
+
+section.equipment img {
+  width: 100%;
+  /* max-width: 400px; */
+  /* height: fit-content; */
+  /* border-radius: 12px; */
+}
+
+@media (min-width: 1000px) {}
+
+@media (min-width: 800px) {
+  section.email:first-child {
+    /* flex-grow: 2; */
+    margin-right: 2em;
+  }
+
+}
