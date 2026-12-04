@@ -10,6 +10,7 @@
 
 section.email {
   margin: 2em;
+  background-color: var(--purple);
 }
 
 section.email:first-child {
@@ -84,6 +85,12 @@ section.post {
 section.post img {
   max-width: 100%;
   margin: none;
+}
+
+video {
+  display: block;
+  max-width: 100%;
+  margin: auto;
 }
 
 table {
